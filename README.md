@@ -63,73 +63,51 @@ Designed to work alongside humans in suitable collaborative environments.
 ### Spherical Robot
 Uses a combination of rotary and linear movements.
 
-## 6. Applications of Robotic Arms
+## Why Choose a 5-DOF Robotic Arm?
 
-- Industrial automation
-- Pick-and-place operations
-- Material handling
-- Welding and painting
-- Assembly operations
-- Medical and laboratory applications
-- Research and education
-- Packaging and sorting
+A 5-DOF (Five Degrees of Freedom) robotic arm provides a practical balance between movement flexibility, mechanical complexity, development cost, and control requirements.
 
-## 7. Technologies Used in This Project
+For this project, we selected a 5-DOF robotic arm as the initial platform for studying robotic arm design, simulation, and motion control.
 
-| Technology | Purpose |
+### 1. Key Reasons for Selection
+
+- **Balanced complexity:** Offers more flexibility than 3-DOF and 4-DOF configurations.
+- **Research opportunities:** Supports the study of Forward Kinematics, Inverse Kinematics, and trajectory planning.
+- **Control system development:** Provides experience with five independent joints.
+- **ROS 2 compatibility:** Can be integrated with ROS 2, Gazebo Harmonic, RViz2, and ros2_control.
+- **Practical applications:** Suitable for educational robotics, pick-and-place operations, material handling, and laboratory automation.
+
+### 2. DOF Comparison
+
+| Configuration | General Capability |
 |---|---|
-| ROS 2 Jazzy | Robot software framework |
-| Gazebo Harmonic | Robot simulation |
-| RViz2 | Robot visualization |
-| URDF/Xacro | Robot description |
-| Python | Programming and automation |
-| ros2_control | Robot joint control |
-| GitHub | Project version control and documentation |
+| 3-DOF | Basic positioning |
+| 4-DOF | Positioning with additional orientation control |
+| 5-DOF | Extended positioning and orientation flexibility |
+| 6-DOF | Greater flexibility for controlling position and orientation |
+
+### 3. Our 5-DOF Robotic Arm Configuration
+
+The current simulation consists of five independent joints:
+
+| Joint | Joint Type | Movement |
+|---|---|---|
+| Joint 1 | Base | Yaw |
+| Joint 2 | Shoulder | Pitch |
+| Joint 3 | Elbow 1 | Pitch |
+| Joint 4 | Elbow 2 | Pitch |
+| Joint 5 | Wrist | Roll |
+
+### 4. Why Not 6-DOF?
+
+A 6-DOF robotic arm provides greater end-effector orientation flexibility. However, it also introduces another joint, increasing mechanical and control complexity.
+
+For our initial research and simulation, a 5-DOF configuration provides a useful starting point. The final configuration should depend on the application's requirements.
+
+### 5. Conclusion
+
+We selected a 5-DOF robotic arm as our initial research platform because it provides a useful combination of functionality, flexibility, and manageable complexity.
+
+The project will help us understand robotic arm architecture, joint control, kinematics, simulation, and potential real-world applications.
 
 
-## 9. Research Areas
-
-The following topics are important for robotic arm research:
-
-- Existing robotic arm designs and manufacturers.
-- Comparison of DOF configurations.
-- Mechanical design and materials.
-- Motor and actuator selection.
-- Payload and workspace analysis.
-- Forward Kinematics (FK).
-- Inverse Kinematics (IK).
-- Motion planning and trajectory generation.
-- ROS 2 integration.
-- Simulation and hardware implementation.
-- Cost and market comparison.
-
-## 10. Project Objectives
-
-1. Understand the fundamentals of robotic arm technology.
-2. Research existing robotic arms available in the market.
-3. Compare different robotic arm configurations.
-4. Study mechanical and electronic components.
-5. Explore ROS 2 and Gazebo Harmonic simulation.
-6. Understand robotic arm kinematics and motion control.
-7. Identify potential applications and future development opportunities.
-
-## 11. Future Scope
-
-- Develop a detailed market comparison of robotic arms.
-- Implement Forward and Inverse Kinematics.
-- Integrate MoveIt 2 for motion planning.
-- Explore different end-effector designs.
-- Study hardware implementation.
-- Evaluate robotic arm performance and cost.
-
-## 12. Conclusion
-
-Robotic arms are an important part of modern automation and robotics engineering. Understanding their mechanical structure, control systems, kinematics, and applications is essential for developing effective robotic solutions.
-
-This project aims to combine market research with practical ROS 2 simulation to build a better understanding of robotic arm technologies.
-
----
-
-**Project:** Robotic Arm Market Research  
-**Organization:** Robotry AI  
-**Simulation Environment:** ROS 2 Jazzy + Gazebo Harmonic
