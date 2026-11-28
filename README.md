@@ -104,7 +104,7 @@ A 6-DOF robotic arm provides greater end-effector orientation flexibility. Howev
 
 For our initial research and simulation, a 5-DOF configuration provides a useful starting point. The final configuration should depend on the application's requirements.
 
-### 5. Conclusion
+
 
 # Research 02: Lynxmotion LSS 5-DOF Robotic Arm – Product Study
 
