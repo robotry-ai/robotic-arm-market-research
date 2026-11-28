@@ -106,6 +106,81 @@ For our initial research and simulation, a 5-DOF configuration provides a useful
 
 ### 5. Conclusion
 
+# Research 02: Lynxmotion LSS 5-DOF Robotic Arm – Product Study
+
+## 1. Introduction
+
+As part of our robotic arm market research at Robotry AI, we studied the Lynxmotion LSS 5-DOF Robotic Arm.
+
+Lynxmotion is a robotics manufacturer offering modular robotic platforms and components. Its LSS 5-DOF robotic arm is an example of an articulated robotic manipulator designed for educational, experimental, and research applications.
+
+## 2. Product Overview
+
+**Product Name:** Lynxmotion LSS 5-DOF Robotic Arm  
+**Manufacturer:** Lynxmotion  
+**Product Series:** SES V2  
+**Robot Configuration:** Articulated Robotic Arm  
+**Degrees of Freedom:** 5 DOF + Gripper
+
+## 3. Mechanical Architecture
+
+The robotic arm consists of five primary rotational joints and a gripper mechanism.
+
+Its mechanical structure uses modular brackets, servo motors, connecting links, and mounting components.
+
+### Joint Identification
+
+![Lynxmotion LSS 5-DOF Joint Configuration](images/lynxmotion-lss-5dof-joint-layout.png)
+
+
+## 4. Actuator Technology
+
+The robotic arm uses Lynxmotion Smart Servos (LSS).
+
+These actuators support position control and provide feedback information, including position, voltage, temperature, and other operating parameters.
+
+## 5. Technical Features
+
+- Five independent robotic joints.
+- Smart Servo actuator technology.
+- Modular mechanical construction.
+- Feedback-based servo control.
+- Gripper mechanism for object handling.
+- Support for robotic experimentation and development.
+
+## 6. ROS 2 Integration
+
+We also explored the ROS 2 support provided for the Lynxmotion robotic arm.
+
+The ROS 2 implementation provides a useful reference for understanding robot description, joint control, visualization, and simulation.
+
+This can help us evaluate how an existing commercial robotic arm is integrated into a ROS 2 development environment.
+
+## 7. Research Observations
+
+From this product study, we identified several important areas for our own robotic arm development:
+
+1. Mechanical arrangement of five rotational joints.
+2. Selection of actuators based on joint torque requirements.
+3. Smart Servo communication and feedback.
+4. Robot description using URDF.
+5. ROS 2-based visualization and simulation.
+6. Joint control and motion planning.
+
+## 8. Relevance to Our Project
+
+The Lynxmotion LSS 5-DOF robotic arm serves as a reference platform for our ongoing 5-DOF robotic arm research.
+
+Studying its mechanical architecture, actuator technology, and ROS 2 integration will help us understand existing solutions and identify potential improvements for our own robotic arm.
+
+## 9. Reference
+
+Official Documentation:
+
+https://wiki.lynxmotion.com/info/wiki/lynxmotion/view/ses-v2/ses-v2-arms/lss-5dof-arm/
+
+
+
 We selected a 5-DOF robotic arm as our initial research platform because it provides a useful combination of functionality, flexibility, and manageable complexity.
 
 The project will help us understand robotic arm architecture, joint control, kinematics, simulation, and potential real-world applications.
