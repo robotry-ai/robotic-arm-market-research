@@ -131,7 +131,7 @@ Its mechanical structure uses modular brackets, servo motors, connecting links, 
 
 ### Joint Identification
 
-![Lynxmotion LSS 5-DOF Joint Configuration](images/lynxmotion-lss-5dof-joint-layout.png)
+![Lynxmotion LSS 5-DOF Joint Configuration](Robotics%20Arm.png)
 
 ## 4. Actuator Technology
 
