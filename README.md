@@ -128,10 +128,10 @@ The robotic arm consists of five primary rotational joints and a gripper mechani
 
 Its mechanical structure uses modular brackets, servo motors, connecting links, and mounting components.
 
+
 ### Joint Identification
 
-![Lynxmotion LSS 5-DOF Joint Configuration](Robotics Arm.png)
-
+![Lynxmotion LSS 5-DOF Joint Configuration](images/lynxmotion-lss-5dof-joint-layout.png)
 
 ## 4. Actuator Technology
 
