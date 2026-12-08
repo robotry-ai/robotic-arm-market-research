@@ -185,4 +185,128 @@ We selected a 5-DOF robotic arm as our initial research platform because it prov
 
 The project will help us understand robotic arm architecture, joint control, kinematics, simulation, and potential real-world applications.
 
+# Research 03: Festo TentacleGripper – Bio-inspired Soft Robotic Gripper
+
+## 1. Introduction
+
+As part of our robotics research at Robotry AI, we explored the Festo TentacleGripper, a bio-inspired robotic gripping system developed by Festo.
+
+The TentacleGripper is inspired by the natural movement and gripping mechanism of an octopus tentacle.
+
+Unlike conventional robotic grippers that use rigid mechanical fingers, this system uses a flexible silicone structure to handle objects gently.
+
+This research focuses on understanding its working principle, pneumatic actuation, suction-based gripping mechanism, and potential applications in robotics and automation.
+
+## Festo TentacleGripper
+
+![Festo TentacleGripper](images/festo-tentaclegripper.webp)
+
+*Source: Festo – Bionic Learning Network*
+
+## 2. Product Overview
+
+**Product Name:** Festo TentacleGripper  
+**Manufacturer:** Festo  
+**Technology:** Soft Robotics  
+**Working Principle:** Pneumatic Actuation and Vacuum Gripping  
+**Design Inspiration:** Octopus Tentacle  
+**Main Material:** Silicone
+
+## 3. Mechanical Architecture
+
+The TentacleGripper consists of a flexible silicone structure designed to bend and wrap around objects.
+
+Its structure includes:
+
+- Flexible silicone tentacle.
+- Two rows of suction cups.
+- Pneumatic connection.
+- Vacuum-based gripping mechanism.
+
+The flexible structure allows the gripper to adapt to objects with different shapes.
+
+## 4. Working Principle
+
+The TentacleGripper operates using a combination of pneumatic actuation and vacuum gripping.
+
+### Step 1: Pneumatic Actuation
+
+When compressed air is supplied to the silicone structure, the tentacle bends inward.
+
+### Step 2: Object Wrapping
+
+The flexible tentacle wraps around the object, creating a form-fitting grip.
+
+### Step 3: Suction Mechanism
+
+Two rows of suction cups are integrated into the inside of the silicone tentacle.
+
+The smaller suction cups near the tip work passively, while vacuum can be applied to the larger suction cups.
+
+### Step 4: Object Holding
+
+The vacuum helps the suction cups adhere to the object, allowing the gripper to hold objects of different shapes securely.
+
+## 5. Key Technical Features
+
+- Flexible silicone construction.
+- Pneumatic actuation.
+- Vacuum-based gripping.
+- Two rows of integrated suction cups.
+- Adaptability to objects with different shapes.
+- Gentle object handling.
+- Bio-inspired mechanical design.
+
+## 6. Soft Robotics and Human-Robot Collaboration
+
+One important application of the TentacleGripper is its potential use in safe human-robot collaboration.
+
+Due to its soft silicone structure, it can grip objects gently.
+
+Festo has tested this gripper with two pneumatic lightweight robots:
+
+1. BionicMotionRobot
+2. BionicCobot
+
+These robots are designed with flexible kinematics and variable stiffness.
+
+This approach has potential for collaborative workspaces where robots and humans interact directly.
+
+## 7. Research Observations
+
+From this product study, we identified several important concepts:
+
+1. Bio-inspired robotic design.
+2. Soft robotic structures.
+3. Pneumatic actuation.
+4. Vacuum-based gripping.
+5. Adaptive gripping mechanisms.
+6. Object handling using flexible materials.
+7. Human-robot collaboration.
+
+## 8. Relevance to Our Robotic Arm Project
+
+The Festo TentacleGripper provides an interesting reference for exploring alternative end-effector designs.
+
+Our current robotic arm research focuses on conventional robotic joints and gripper mechanisms.
+
+Studying this technology helps us understand how flexible gripping mechanisms can improve object handling, especially when working with objects of different shapes and sizes.
+
+In the future, we can explore the possibility of integrating a soft robotic gripper with our 5-DOF robotic arm.
+
+## 9. Conclusion
+
+The Festo TentacleGripper demonstrates how biological principles can be applied to robotic engineering.
+
+Its combination of pneumatic actuation, flexible silicone construction, and vacuum-based gripping provides an alternative to conventional rigid grippers.
+
+This research expands our understanding of robotic end-effectors and introduces new possibilities for developing adaptive and flexible robotic gripping systems.
+
+## 10. Reference
+
+**Official Documentation:**  
+https://www.festo.com/us/en/e/about-festo/research-and-development/bionic-learning-network/bionic-grippers-and-soft-robots/tentaclegripper-id_33321/
+
+**Manufacturer:** Festo
+
 
