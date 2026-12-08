@@ -197,11 +197,28 @@ Unlike conventional robotic grippers that use rigid mechanical fingers, this sys
 
 This research focuses on understanding its working principle, pneumatic actuation, suction-based gripping mechanism, and potential applications in robotics and automation.
 
-## Festo TentacleGripper
+## 3. Mechanical Architecture
 
-![Festo TentacleGripper](images/festo-tentaclegripper.webp)
+The Festo TentacleGripper uses a flexible silicone structure
+inspired by the tentacles of an octopus.
 
-*Source: Festo – Bionic Learning Network*
+### 3.1 TentacleGripper Overview
+
+![Festo TentacleGripper](bionicmotionrobot-octopusgripper-00513-festo~1_h820.webp)
+
+*Figure 1: Festo TentacleGripper – Overall Design*
+
+### 3.2 Suction Cup Mechanism
+
+![Festo TentacleGripper Suction Cups](bionics-octopusgripper-detail-00029-festo_h820.webp)
+
+*Figure 2: Detailed View of the Suction Cup Mechanism*
+
+### 3.3 Bionic Cobot Integration
+
+![Festo Bionic Cobot](bionics-bioniccobot-octopusgripper-00592-festo~1_w1320.webp)
+
+*Figure 3: TentacleGripper Integrated with BionicCobot*
 
 ## 2. Product Overview
 
